@@ -9,6 +9,8 @@ But if the player successfully reach the end then they will enter the next stage
 
 The layout of the game will be mainly compose of different landscape. The structure and layout of the landscape will differ as they level increase further. The layout as mentioned above, will be mainly 2.5D, compose of the  main character. lighting Ball is the main character, with the opposing force is the lacer beam. There wont be music effects on the background. 
 
+![Chart layout](https://github.com/7-PeterNime/My_Project-CS203-/blob/main/process-maps-b.png?raw=true)
+
 
 **Primary & Secondary Features/Mechanics/Inputs**
 
