@@ -30,6 +30,8 @@ forward or backward.
 
 **Wireframe**
 
+![Wireframe](https://github.com/7-PeterNime/My_Project-CS203-/blob/main/Wireframe.jpeg)
+
 
 
 
