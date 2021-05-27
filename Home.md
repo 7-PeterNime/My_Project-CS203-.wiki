@@ -28,6 +28,9 @@ forward or backward.
 **Flowchart**
 ![Flowchart](https://github.com/7-PeterNime/My_Project-CS203-/blob/main/Flow%20Chart.jpeg)
 
+**Wireframe**
+
+
 
 
 
