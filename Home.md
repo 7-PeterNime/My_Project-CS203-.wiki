@@ -8,8 +8,7 @@ But if the player successfully reaches the end then they will enter the next sta
  **Asset Sheet**
 
 The layout of the game will be mainly composed of different landscapes. The structure and layout of the landscape will differ as to the level increase further. The layout as mentioned above will be mainly 2.5D, composed of the main character. lighting Ball is the main character, with the opposing force is the lacer beam. There won't is music effects in the background. 
-![LandScape](https://catlikecoding.com/unity/tutorials/runner/particles_in_action.png)
-
+![landscape](https://i.pinimg.com/originals/5d/f7/ff/5df7ffbee1b8ec486c5ebfc9020c1e0d.jpg)
 
 
 
@@ -27,6 +26,7 @@ The energy bar and power bar will be on the top left-hand side. indicating the e
 forward or backward.
 
 **Flow Chart**
+
 
 
 
