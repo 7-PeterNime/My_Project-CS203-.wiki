@@ -26,6 +26,7 @@ The energy bar and power bar will be on the top left-hand side. indicating the e
 forward or backward.
 
 **Flowchart**
+![Flowchart](https://github.com/7-PeterNime/My_Project-CS203-/blob/main/Flow%20Chart.jpeg)
 
 
 
