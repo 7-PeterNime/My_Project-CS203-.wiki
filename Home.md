@@ -17,7 +17,7 @@ The layout of the game will be mainly composed of different landscapes. The stru
 Spacebar - Jump
 A - Move Backward
 D - Forward
-E - Actions
+E - Actions/Power
 
 The player will use the E button to release the green laser to draw the cube close to jump up the clip. 
 
@@ -25,7 +25,7 @@ The player will use the E button to release the green laser to draw the cube clo
 The energy bar and power bar will be on the top left-hand side. indicating the energy and life expectancy of the player as he or she rolls the ball
 forward or backward.
 
-**Flow Chart**
+
 
 
 
