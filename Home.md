@@ -25,7 +25,8 @@ The player will use the E button to release the green laser to draw the cube clo
 The energy bar and power bar will be on the top left-hand side. indicating the energy and life expectancy of the player as he or she rolls the ball
 forward or backward.
 
-![](https://github.com/7-PeterNime/My_Project-CS203-/blob/main/Flow%20Chart1.pdf)
+**Flowchart**
+
 
 
 
